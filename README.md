@@ -2,7 +2,7 @@
 
 Welcome! This repository is a beginner-friendly knowledge base for learning Python fundamentals and taking your first steps into AI development.
 
-Instead of one huge file, these notes are split into **connected atomic notes** inside [`notes/`](notes/01-getting-started.md)—just like an **Obsidian vault**. You can open this folder as a vault in **Obsidian** to explore the Graph View and backlinks, or browse everything directly on **GitHub** and **VS Code**.
+inside [`notes/`](notes/01-getting-started.md)—just like an **Obsidian vault**. You can open this folder as a vault in **Obsidian** to explore the Graph View and backlinks, or browse everything directly on **GitHub** and **VS Code**.
 
 > **How to study:** Start at Lesson 1, follow the **Previous / Next / Related** links at the bottom of each note, and run the linked `.py` practice files in your terminal.
 
